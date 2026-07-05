@@ -1,0 +1,1200 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jet Set Casablanca | Restaurant & Salon de Thé de Luxe</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: {
+                            50: '#fbf9f4',
+                            100: '#f5f0e3',
+                            200: '#e5d7b5',
+                            300: '#d5be87',
+                            400: '#c5a85c', /* Premium Luxury Gold Accent */
+                            500: '#b29348',
+                            600: '#8e7233',
+                        },
+                        charcoal: '#1c1c1c',
+                        cream: '#fbf9f4'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'Georgia', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght=0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #ffffff;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #c5a85c;
+            border-radius: 4px;
+        }
+        
+        .oriental-pattern {
+            background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M40 0l-4 8-8-4 4 8-8 0 8 4-4 8 8-4 0 8 4-8 4 8 0-8 8 4-4-8 8 0-8-4 4-8-8 4 4-8zm0 80l-4-8-8 4 4-8-8 0 8-4-4-8 8 4 0-8 4 8 4-8 0 8 8-4-4 8 8 0-8 4 4 8-8-4 4 8zm-40-40l8-4-4-8 8 4 0-8 4 8 4-8 0 8 8-4-4 8 8 0-8 4 4 8-8-4-4 8 4-8-8-4 8 0-8-4zm80 0l-8-4 4-8-8 4 0-8-4 8-4-8 0 8-8-4 4 8-8 0 8 4-4 8 8-4 4 8-4-8 8-4-8 0 8-4z' fill='%23c5a85c' fill-opacity='0.04' fill-rule='evenodd'/%3E%3C/svg%3E");
+        }
+
+        .gold-border-glow {
+            box-shadow: 0 0 15px rgba(197, 168, 92, 0.15);
+            border: 1px solid rgba(197, 168, 92, 0.3);
+            transition: all 0.3s ease;
+        }
+        .gold-border-glow:hover {
+            box-shadow: 0 0 25px rgba(197, 168, 92, 0.3);
+            border: 1px solid rgba(197, 168, 92, 0.7);
+        }
+    </style>
+</head>
+<body class="bg-white text-charcoal font-sans antialiased overflow-x-hidden">
+
+    <!-- Top Delivery Banner -->
+    <div class="bg-charcoal text-[#fbf9f4] py-2.5 px-4 text-center border-b border-gold-400/30 text-xs md:text-sm tracking-widest uppercase transition-all duration-300 relative z-50">
+        <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-center gap-2">
+            <span class="inline-flex items-center text-gold-400 font-semibold animate-pulse">
+                <i class="fa-solid fa-star text-[10px] mr-1.5"></i> EXCLUSIVITÉ CASABLANCA <i class="fa-solid fa-star text-[10px] ml-1.5"></i>
+            </span>
+            <span class="opacity-50">|</span>
+            <a href="tel:0522525454" class="hover:text-gold-400 transition-colors flex items-center font-semibold tracking-wider">
+                <i class="fa-solid fa-phone text-gold-400 mr-2 animate-bounce"></i>
+                <span>Livraison à domicile : <span class="underline text-gold-400 hover:text-white transition-colors">0522525454</span></span>
+            </a>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header id="main-header" class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-gold-100 transition-all duration-300 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 sm:h-24 flex items-center justify-between">
+            
+            <!-- Logo Section with exact filename -->
+            <a href="#" class="flex items-center gap-3 group">
+                <div class="h-14 w-14 sm:h-16 sm:w-16 relative">
+                    <img src="Capture d'écran 2026-07-05 231136.jpg" onerror="handleMenuImageError(this, '231136')" alt="Jet Set Logo Emblem" class="h-full w-full object-cover rounded-full border border-gold-400 p-0.5 shadow-md group-hover:scale-105 transition-transform duration-300">
+                </div>
+                <div class="flex flex-col">
+                    <span class="font-serif text-xl sm:text-2xl tracking-[0.25em] font-bold text-charcoal group-hover:text-gold-400 transition-colors">JET SET</span>
+                    <span class="text-[9px] sm:text-[10px] tracking-[0.4em] text-gold-400 uppercase font-medium">Casablanca</span>
+                </div>
+            </a>
+
+            <!-- Desktop Navigation -->
+            <nav class="hidden md:flex items-center space-x-8 font-medium text-xs sm:text-sm tracking-widest uppercase">
+                <a href="#accueil" class="text-gold-400 hover:text-gold-500 transition-colors">Accueil</a>
+                <a href="#a-propos" class="text-charcoal hover:text-gold-400 transition-colors">Notre Salon</a>
+                <a href="#carte-menu" class="text-charcoal hover:text-gold-400 transition-colors">La Carte</a>
+                <a href="#reservation" class="text-charcoal hover:text-gold-400 transition-colors">Réservation</a>
+                <a href="#contact" class="text-charcoal hover:text-gold-400 transition-colors">Contact</a>
+            </nav>
+
+            <!-- Call To Action Button -->
+            <div class="hidden sm:flex items-center gap-4">
+                <a href="#reservation" class="bg-charcoal hover:bg-gold-400 text-white hover:text-charcoal px-6 py-3 border border-gold-400 text-xs tracking-widest uppercase font-semibold transition-all duration-500 rounded-sm">
+                    Réserver une Table
+                </a>
+            </div>
+
+            <!-- Mobile Hamburger Button -->
+            <button id="mobile-menu-btn" class="md:hidden text-charcoal hover:text-gold-400 p-2 focus:outline-none" aria-label="Toggle Menu">
+                <i class="fa-solid fa-bars-staggered text-2xl"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Drawer Navigation -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gold-100 absolute w-full left-0 py-6 px-4 shadow-xl flex flex-col space-y-4 font-semibold text-xs tracking-widest uppercase">
+            <a href="#accueil" class="mobile-link text-gold-400 py-2 border-b border-gold-50/50">Accueil</a>
+            <a href="#a-propos" class="mobile-link text-charcoal py-2 border-b border-gold-50/50">Notre Salon</a>
+            <a href="#carte-menu" class="mobile-link text-charcoal py-2 border-b border-gold-50/50">La Carte</a>
+            <a href="#reservation" class="mobile-link text-charcoal py-2 border-b border-gold-50/50">Réservation</a>
+            <a href="#contact" class="mobile-link text-charcoal py-2 border-b border-gold-50/50">Contact</a>
+            <a href="#reservation" class="mobile-link bg-charcoal text-white text-center py-3 border border-gold-400 rounded-sm mt-4">
+                Réserver une Table
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="relative min-h-[85vh] flex items-center justify-center bg-cream overflow-hidden oriental-pattern py-16">
+        <div class="absolute -top-12 -left-12 w-64 h-64 bg-gold-400/5 rounded-full blur-2xl pointer-events-none"></div>
+        <div class="absolute -bottom-12 -right-12 w-80 h-80 bg-gold-400/5 rounded-full blur-3xl pointer-events-none"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            
+            <!-- Hero Left: Text Content -->
+            <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                <div class="inline-flex items-center gap-2 px-3 py-1 bg-white border border-gold-400/20 rounded-full shadow-sm">
+                    <span class="w-1.5 h-1.5 rounded-full bg-gold-400 animate-pulse"></span>
+                    <span class="text-[10px] sm:text-xs tracking-widest uppercase font-medium text-gold-600">L'Excellence Gastronomique Orientale</span>
+                </div>
+                
+                <h1 class="font-serif text-3xl sm:text-4xl md:text-5xl lg:text-6xl text-charcoal leading-tight">
+                    Bienvenue chez <span class="text-gold-400 font-semibold block sm:inline">Jet Set</span>
+                </h1>
+                
+                <p class="font-serif italic text-lg sm:text-xl lg:text-2xl text-gold-600 font-light">
+                    L'harmonie entre l'authenticité orientale et la convivialité marocaine
+                </p>
+                
+                <p class="text-charcoal/70 max-w-xl mx-auto lg:mx-0 text-sm sm:text-base leading-relaxed">
+                    Niché au cœur de Casablanca, Jet Set vous accueille dans un décor majestueux mariant raffinement moderne et finesse artisanale. Savourez notre carte d'exception soigneusement élaborée pour sublimer vos moments gourmands.
+                </p>
+                
+                <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-4">
+                    <a href="#reservation" class="bg-gold-400 hover:bg-charcoal text-white hover:text-white px-8 py-4 text-xs tracking-widest uppercase font-bold transition-all duration-300 rounded-sm shadow-md hover:shadow-lg flex items-center gap-2">
+                        <span>Réserver</span>
+                        <i class="fa-solid fa-chevron-right text-[10px]"></i>
+                    </a>
+                    <a href="#carte-menu" class="bg-white hover:bg-gold-50 text-charcoal px-8 py-4 text-xs tracking-widest uppercase font-bold transition-all duration-300 rounded-sm border border-gold-400 flex items-center gap-2">
+                        <span>Voir le Menu</span>
+                        <i class="fa-solid fa-utensils text-[10px] text-gold-400"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Hero Right: Image Showcase -->
+            <div class="lg:col-span-5 flex justify-center">
+                <div class="relative w-full max-w-sm sm:max-w-md">
+                    <div class="absolute inset-0 border-2 border-gold-400 translate-x-4 translate-y-4 rounded-sm -z-10"></div>
+                    <div class="relative overflow-hidden shadow-2xl rounded-sm gold-border-glow bg-white p-2">
+                        <img src="Capture d'écran 2026-07-05 231237.jpg" onerror="handleMenuImageError(this, '231237')" alt="Jet Set Gastronomy Showcase" class="w-full h-auto object-cover rounded-sm hover:scale-105 transition-transform duration-700">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="carte-menu" class="py-20 bg-white relative oriental-pattern">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center max-w-2xl mx-auto mb-16 space-y-4">
+                <div class="flex justify-center text-gold-400 text-xl gap-1">
+                    <i class="fa-solid fa-leaf"></i>
+                    <i class="fa-solid fa-crown mx-1"></i>
+                    <i class="fa-solid fa-leaf"></i>
+                </div>
+                <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl text-charcoal">La Carte Gastronomique</h2>
+                <div class="h-[1px] w-32 bg-gold-400 mx-auto"></div>
+                <p class="text-charcoal/60 text-sm sm:text-base italic">
+                    Parcourez notre carte. Cliquez sur l'image de gauche de chaque section pour l'agrandir en haute définition.
+                </p>
+            </div>
+
+            <!-- TAB CONTROLS -->
+            <div class="flex justify-start md:justify-center overflow-x-auto pb-4 mb-12 scrollbar-none border-b border-gold-100">
+                <div class="flex space-x-2 md:space-x-4 px-2 min-w-max">
+                    <button onclick="switchTab('tab-breakfast')" id="btn-tab-breakfast" class="menu-tab-btn active px-5 py-3 text-xs tracking-widest uppercase font-semibold border-b-2 border-gold-400 text-gold-400 transition-all duration-300">
+                        <i class="fa-solid fa-mug-saucer mr-2"></i>Petit Déjeuner
+                    </button>
+                    <button onclick="switchTab('tab-starters')" id="btn-tab-starters" class="menu-tab-btn px-5 py-3 text-xs tracking-widest uppercase font-semibold border-b-2 border-transparent text-charcoal hover:text-gold-400 transition-all duration-300">
+                        <i class="fa-solid fa-bowl-food mr-2"></i>Entrées & Salades
+                    </button>
+                    <button onclick="switchTab('tab-mains')" id="btn-tab-mains" class="menu-tab-btn px-5 py-3 text-xs tracking-widest uppercase font-semibold border-b-2 border-transparent text-charcoal hover:text-gold-400 transition-all duration-300">
+                        <i class="fa-solid fa-fire-burner mr-2"></i>Plats & Grills
+                    </button>
+                    <button onclick="switchTab('tab-pizzas')" id="btn-tab-pizzas" class="menu-tab-btn px-5 py-3 text-xs tracking-widest uppercase font-semibold border-b-2 border-transparent text-charcoal hover:text-gold-400 transition-all duration-300">
+                        <i class="fa-solid fa-pizza-slice mr-2"></i>Pizzas & Crêpes
+                    </button>
+                    <button onclick="switchTab('tab-desserts')" id="btn-tab-desserts" class="menu-tab-btn px-5 py-3 text-xs tracking-widest uppercase font-semibold border-b-2 border-transparent text-charcoal hover:text-gold-400 transition-all duration-300">
+                        <i class="fa-solid fa-ice-cream mr-2"></i>Desserts & Cocktails
+                    </button>
+                </div>
+            </div>
+
+            <!-- TAB 1: PETIT DÉJEUNER -->
+            <div id="tab-breakfast" class="menu-tab-content space-y-12">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                    <div class="lg:col-span-5 space-y-4">
+                        <p class="text-xs uppercase tracking-widest font-semibold text-gold-600">Menu Original Référence</p>
+                        <div class="relative group cursor-pointer" onclick="openLightbox(this)">
+                            <div class="absolute inset-0 bg-charcoal/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center text-white font-semibold text-sm z-10 rounded-lg">
+                                <span class="bg-charcoal/80 px-4 py-2 border border-gold-400 rounded-sm">
+                                    <i class="fa-solid fa-magnifying-glass-plus mr-2 text-gold-400"></i>Agrandir la page
+                                </span>
+                            </div>
+                            <img src="Capture d'écran 2026-07-05 231202.jpg" onerror="handleMenuImageError(this, '231202')" alt="Petit Déjeuner Menu" class="w-full h-auto object-contain rounded-lg gold-border-glow shadow-md">
+                        </div>
+                    </div>
+                    
+                    <div class="lg:col-span-7 space-y-6">
+                        <h3 class="font-serif text-2xl text-charcoal border-b border-gold-200 pb-3 flex justify-between items-end">
+                            <span>Formules Petit Déjeuner Prestige</span>
+                        </h3>
+                        
+                        <div class="bg-cream/50 p-6 rounded-sm border border-gold-100/50 hover:bg-cream hover:border-gold-300 transition-all duration-300 flex flex-col md:flex-row justify-between gap-4 items-start">
+                            <div class="space-y-2 flex-1">
+                                <div class="flex justify-between items-center">
+                                    <h4 class="font-serif text-lg font-bold text-charcoal flex items-center gap-2">Bonjour</h4>
+                                    <span class="font-serif text-lg font-bold text-gold-600">49 DHS</span>
+                                </div>
+                                <p class="text-xs sm:text-sm text-charcoal/70 leading-relaxed">Mini Viennoiserie ou Pain Grillé, Beurre et Confiture, Jus d'orange, Boisson chaude, Yaourt, Eau minérale.</p>
+                            </div>
+                            <button onclick="addToPreorder('Formule Bonjour', 49)" class="bg-charcoal hover:bg-gold-400 text-white hover:text-charcoal px-4 py-2 text-xs font-semibold uppercase tracking-wider rounded transition-colors whitespace-nowrap">Ajouter</button>
+                        </div>
+
+                        <div class="bg-cream/50 p-6 rounded-sm border border-gold-100/50 hover:bg-cream hover:border-gold-300 transition-all duration-300 flex flex-col md:flex-row justify-between gap-4 items-start">
+                            <div class="space-y-2 flex-1">
+                                <div class="flex justify-between items-center">
+                                    <h4 class="font-serif text-lg font-bold text-charcoal flex items-center gap-2">Casablanca</h4>
+                                    <span class="font-serif text-lg font-bold text-gold-600">58 DHS</span>
+                                </div>
+                                <p class="text-xs sm:text-sm text-charcoal/70 leading-relaxed">Oeufs au plat, Charcuterie, Edam, Huile d'olive, jben, olives, Jus d'orange, Boisson chaude, Pizza Marocaine, Yaourt, Eau minérale.</p>
+                            </div>
+                            <button onclick="addToPreorder('Formule Casablanca', 58)" class="bg-charcoal hover:bg-gold-400 text-white hover:text-charcoal px-4 py-2 text-xs font-semibold uppercase tracking-wider rounded transition-colors whitespace-nowrap">Ajouter</button>
+                        </div>
+
+                        <div class="bg-cream/50 p-6 rounded-sm border border-gold-100/50 hover:bg-cream hover:border-gold-300 transition-all duration-300 flex flex-col md:flex-row justify-between gap-4 items-start">
+                            <div class="space-y-2 flex-1">
+                                <div class="flex justify-between items-center">
+                                    <h4 class="font-serif text-lg font-bold text-charcoal flex items-center gap-2">Beldi</h4>
+                                    <span class="font-serif text-lg font-bold text-gold-600">55 DHS</span>
+                                </div>
+                                <p class="text-xs sm:text-sm text-charcoal/70 leading-relaxed">Rghayef, Baghrir et Harcha, Huile d'olive, Beurre et miel, Jus d'orange, Boisson chaude, Pizza Marocaine, Yaourt, Eau minérale.</p>
+                            </div>
+                            <button onclick="addToPreorder('Formule Beldi', 55)" class="bg-charcoal hover:bg-gold-400 text-white hover:text-charcoal px-4 py-2 text-xs font-semibold uppercase tracking-wider rounded transition-colors whitespace-nowrap">Ajouter</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TAB 2: ENTRÉES & SALADES -->
+            <div id="tab-starters" class="menu-tab-content hidden space-y-12">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                    <div class="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 gap-4 lg:flex lg:flex-col lg:space-y-4">
+                        <div class="space-y-2">
+                            <p class="text-xs uppercase tracking-widest font-semibold text-gold-600">Entrées Froides</p>
+                            <div class="relative group cursor-pointer" onclick="openLightbox(this)">
+                                <img src="Capture d'écran 2026-07-05 231237.jpg" onerror="handleMenuImageError(this, '231237')" alt="Entrées Froides Menu" class="w-full h-auto object-contain rounded-lg gold-border-glow">
+                            </div>
+                        </div>
+                        <div class="space-y-2">
+                            <p class="text-xs uppercase tracking-widest font-semibold text-gold-600">Entrées Chaudes & Salades</p>
+                            <div class="relative group cursor-pointer" onclick="openLightbox(this)">
+                                <img src="Capture d'écran 2026-07-05 231315.jpg" onerror="handleMenuImageError(this, '231315')" alt="Entrées Chaudes Menu" class="w-full h-auto object-contain rounded-lg gold-border-glow">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-7 space-y-6">
+                        <h3 class="font-serif text-2xl text-charcoal border-b border-gold-200 pb-3">L'Art des Mezzés & Salades</h3>
+
+                        <div class="bg-cream/50 p-6 rounded-sm border border-gold-100/50 hover:bg-cream hover:border-gold-300 transition-all duration-300 flex flex-col md:flex-row justify-between gap-4 items-start">
+                            <div class="space-y-2 flex-1">
+                                <div class="flex justify-between items-center">
+                                    <h4 class="font-serif text-lg font-bold text-charcoal">Houmous Tahina</h4>
+                                    <span class="font-serif text-lg font-bold text-gold-600">25 DHS</span>
+                                </div>
+                                <p class="text-xs sm:text-sm text-charcoal/70">Purée fine de pois chiches à la crème de sésame (Tahina) aromatisée à l'ail, filet d'huile d'olive.</p>
+                            </div>
+                            <button onclick="addToPreorder('Houmous Tahina', 25)" class="bg-charcoal hover:bg-gold-400 text-white hover:text-charcoal px-4 py-2 text-xs font-semibold uppercase tracking-wider rounded transition-colors whitespace-nowrap">Ajouter</button>
+                        </div>
+
+                        <div class="bg-cream/50 p-6 rounded-sm border border-gold-100/50 hover:bg-cream hover:border-gold-300 transition-all duration-300 flex flex-col md:flex-row justify-between gap-4 items-start">
+                            <div class="space-y-2 flex-1">
+                                <div class="flex justify-between items-center">
+                                    <h4 class="font-serif text-lg font-bold text-charcoal">Kébbé Traditionnel</h4>
+                                    <span class="font-serif text-lg font-bold text-gold-600">30 DHS</span>
+                                </div>
+                                <p class="text-xs sm:text-sm text-charcoal/70">Boulettes frites d'un mélange de boulgour fin, de viande hachée assaisonnée, d'oignons et de pignons.</p>
+                            </div>
+                            <button onclick="addToPreorder('Kébbé Traditionnel', 30)" class="bg-charcoal hover:bg-gold-400 text-white hover:text-charcoal px-4 py-2 text-xs font-semibold uppercase tracking-wider rounded transition-colors whitespace-nowrap">Ajouter</button>
+                        </div>
+
+                        <div class="bg-cream/50 p-6 rounded-sm border border-gold-100/50 hover:bg-cream hover:border-gold-300 transition-all duration-300 flex flex-col md:flex-row justify-between gap-4 items-start">
+                            <div class="space-y-2 flex-1">
+                                <div class="flex justify-between items-center">
+                                    <h4 class="font-serif text-lg font-bold text-charcoal">Fattouche Impérial</h4>
+                                    <span class="font-serif text-lg font-bold text-gold-600">30 DHS</span>
+                                </div>
+                                <p class="text-xs sm:text-sm text-charcoal/70">Salade fraîche craquante de radis, concombres, tomates, relevée au sumac et mélasse de grenade.</p>
+                            </div>
+                            <button onclick="addToPreorder('Fattouche Impérial', 30)" class="bg-charcoal hover:bg-gold-400 text-white hover:text-charcoal px-4 py-2 text-xs font-semibold uppercase tracking-wider rounded transition-colors whitespace-nowrap">Ajouter</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TAB 3: PLATS & GRILLS -->
+            <div id="tab-mains" class="menu-tab-content hidden space-y-12">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                    <div class="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 gap-4 lg:flex lg:flex-col lg:space-y-4">
+                        <div class="space-y-2">
+                            <p class="text-xs uppercase tracking-widest font-semibold text-gold-600">Le Grand Couscous & Plats</p>
+                            <div class="relative group cursor-pointer" onclick="openLightbox(this)">
+                                <img src="166525360_4054296497961425_6214860812107427213_n.jpg" onerror="handleMenuImageError(this, '166525360_4054296497961425_6214860812107427213_n')" alt="Plats et Grillades Jet Set" class="w-full h-auto object-contain rounded-lg gold-border-glow shadow-sm">
+                            </div>
+                        </div>
+                        <div class="space-y-2">
+                            <p class="text-xs uppercase tracking-widest font-semibold text-gold-600">Sandwichs & Grillades</p>
+                            <div class="relative group cursor-pointer" onclick="openLightbox(this)">
+                                <img src="Capture d'écran 2026-07-05 231330.jpg" onerror="handleMenuImageError(this, '231330')" alt="Sandwiches et Brochettes" class="w-full h-auto object-contain rounded-lg gold-border-glow shadow-sm">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-7 space-y-6">
+                        <h3 class="font-serif text-2xl text-charcoal border-b border-gold-200 pb-3">Plats Nobles & Cuisine Orientale</h3>
+
+                        <div class="bg-cream/50 p-6 rounded-sm border border-gold-100/50 hover:bg-cream hover:border-gold-300 transition-all duration-300 flex flex-col md:flex-row justify-between gap-4 items-start">
+                            <div class="space-y-2 flex-1">
+                                <div class="flex justify-between items-center">
+                                    <h4 class="font-serif text-lg font-bold text-charcoal">Kabsa Royale</h4>
+                                    <span class="font-serif text-lg font-bold text-gold-600">90 DHS</span>
+                                </div>
+                                <p class="text-xs sm:text-sm text-charcoal/70">Riz basmati parfumé d'épices de Kabsa d'origine, amandes effilées grillées, raisins secs, servi avec une viande mijotée ultra-fondante.</p>
+                            </div>
+                            <button onclick="addToPreorder('Kabsa Royale', 90)" class="bg-charcoal hover:bg-gold-400 text-white hover:text-charcoal px-4 py-2 text-xs font-semibold uppercase tracking-wider rounded transition-colors whitespace-nowrap">Ajouter</button>
+                        </div>
+
+                        <div class="bg-cream/50 p-6 rounded-sm border border-gold-100/50 hover:bg-cream hover:border-gold-300 transition-all duration-300 flex flex-col md:flex-row justify-between gap-4 items-start">
+                            <div class="space-y-2 flex-1">
+                                <div class="flex justify-between items-center">
+                                    <h4 class="font-serif text-lg font-bold text-charcoal">Mandi Traditionnel</h4>
+                                    <span class="font-serif text-lg font-bold text-gold-600">85 DHS</span>
+                                </div>
+                                <p class="text-xs sm:text-sm text-charcoal/70">Recette traditionnelle de riz fumé, viandes juteuses de première qualité et sauce salsa d'accompagnement typique.</p>
+                            </div>
+                            <button onclick="addToPreorder('Mandi Traditionnel', 85)" class="bg-charcoal hover:bg-gold-400 text-white hover:text-charcoal px-4 py-2 text-xs font-semibold uppercase tracking-wider rounded transition-colors whitespace-nowrap">Ajouter</button>
+                        </div>
+
+                        <div class="bg-cream/50 p-6 rounded-sm border border-gold-100/50 hover:bg-cream hover:border-gold-300 transition-all duration-300 flex flex-col md:flex-row justify-between gap-4 items-start">
+                            <div class="space-y-2 flex-1">
+                                <div class="flex justify-between items-center">
+                                    <h4 class="font-serif text-lg font-bold text-charcoal">Kebab Khachkhach</h4>
+                                    <span class="font-serif text-lg font-bold text-gold-600">80 DHS</span>
+                                </div>
+                                <p class="text-xs sm:text-sm text-charcoal/70">Brochettes de viande de bœuf hachée très finement, cuites sur grille de braise, présentées sur une purée de tomates grillées chaudes relevées d'ail.</p>
+                            </div>
+                            <button onclick="addToPreorder('Kebab Khachkhach', 80)" class="bg-charcoal hover:bg-gold-400 text-white hover:text-charcoal px-4 py-2 text-xs font-semibold uppercase tracking-wider rounded transition-colors whitespace-nowrap">Ajouter</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TAB 4: PIZZAS & CRÊPES -->
+            <div id="tab-pizzas" class="menu-tab-content hidden space-y-12">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                    <div class="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 gap-4 lg:flex lg:flex-col lg:space-y-4">
+                        <div class="space-y-2">
+                            <p class="text-xs uppercase tracking-widest font-semibold text-gold-600">Nos Pizzas Artisanales</p>
+                            <div class="relative group cursor-pointer" onclick="openLightbox(this)">
+                                <img src="Capture d'écran 2026-07-05 231343.jpg" onerror="handleMenuImageError(this, '231343')" alt="Pizzas Menu Jet Set" class="w-full h-auto object-contain rounded-lg gold-border-glow shadow-sm">
+                            </div>
+                        </div>
+                        <div class="space-y-2">
+                            <p class="text-xs uppercase tracking-widest font-semibold text-gold-600">Crêpes Salées & Sucrées</p>
+                            <div class="relative group cursor-pointer" onclick="openLightbox(this)">
+                                <img src="Capture d'écran 2026-07-05 231249.jpg" onerror="handleMenuImageError(this, '231249')" alt="Crêpes Menu Jet Set" class="w-full h-auto object-contain rounded-lg gold-border-glow shadow-sm">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-7 space-y-6">
+                        <h3 class="font-serif text-2xl text-charcoal border-b border-gold-200 pb-3">Pizzas Authentiques & Crêpes Gourmet</h3>
+
+                        <div class="bg-cream/50 p-6 rounded-sm border border-gold-100/50 hover:bg-cream hover:border-gold-300 transition-all duration-300 flex flex-col md:flex-row justify-between gap-4 items-start">
+                            <div class="space-y-2 flex-1">
+                                <div class="flex justify-between items-center">
+                                    <h4 class="font-serif text-lg font-bold text-charcoal">Pizza Fruits de Mer</h4>
+                                    <span class="font-serif text-lg font-bold text-gold-600">85 DHS</span>
+                                </div>
+                                <p class="text-xs sm:text-sm text-charcoal/70">Sauce tomate mijotée maison, mozzarella râpée, calamars tendres, crevettes roses sautées au basilic.</p>
+                            </div>
+                            <button onclick="addToPreorder('Pizza Fruits de Mer', 85)" class="bg-charcoal hover:bg-gold-400 text-white hover:text-charcoal px-4 py-2 text-xs font-semibold uppercase tracking-wider rounded transition-colors whitespace-nowrap">Ajouter</button>
+                        </div>
+
+                        <div class="bg-cream/50 p-6 rounded-sm border border-gold-100/50 hover:bg-cream hover:border-gold-300 transition-all duration-300 flex flex-col md:flex-row justify-between gap-4 items-start">
+                            <div class="space-y-2 flex-1">
+                                <div class="flex justify-between items-center">
+                                    <h4 class="font-serif text-lg font-bold text-charcoal">Pizza Margarita</h4>
+                                    <span class="font-serif text-lg font-bold text-gold-600">55 DHS</span>
+                                </div>
+                                <p class="text-xs sm:text-sm text-charcoal/70">Une harmonie simple de sauce tomate fraîche, mozzarella filante fondue, huile d'olive vierge et origan sauvage.</p>
+                            </div>
+                            <button onclick="addToPreorder('Pizza Margarita', 55)" class="bg-charcoal hover:bg-gold-400 text-white hover:text-charcoal px-4 py-2 text-xs font-semibold uppercase tracking-wider rounded transition-colors whitespace-nowrap">Ajouter</button>
+                        </div>
+
+                        <div class="bg-cream/50 p-6 rounded-sm border border-gold-100/50 hover:bg-cream hover:border-gold-300 transition-all duration-300 flex flex-col md:flex-row justify-between gap-4 items-start">
+                            <div class="space-y-2 flex-1">
+                                <div class="flex justify-between items-center">
+                                    <h4 class="font-serif text-lg font-bold text-charcoal">Crêpe Jet Set</h4>
+                                    <span class="font-serif text-lg font-bold text-gold-600">48 DHS</span>
+                                </div>
+                                <p class="text-xs sm:text-sm text-charcoal/70">Notre spécialité sucrée : fruits de saison coupés, coulis de fruits tropicaux et glace yaourt onctueuse.</p>
+                            </div>
+                            <button onclick="addToPreorder('Crêpe Jet Set', 48)" class="bg-charcoal hover:bg-gold-400 text-white hover:text-charcoal px-4 py-2 text-xs font-semibold uppercase tracking-wider rounded transition-colors whitespace-nowrap">Ajouter</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TAB 5: DESSERTS & COCKTAILS -->
+            <div id="tab-desserts" class="menu-tab-content hidden space-y-12">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                    <div class="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 gap-4 lg:flex lg:flex-col lg:space-y-4">
+                        <div class="space-y-2">
+                            <p class="text-xs uppercase tracking-widest font-semibold text-gold-600">Douceurs & Pâtisseries</p>
+                            <div class="relative group cursor-pointer" onclick="openLightbox(this)">
+                                <img src="Capture d'écran 2026-07-05 231225.jpg" onerror="handleMenuImageError(this, '231225')" alt="Pâtisseries Menu Jet Set" class="w-full h-auto object-contain rounded-lg gold-border-glow shadow-sm">
+                            </div>
+                        </div>
+                        <div class="space-y-2">
+                            <p class="text-xs uppercase tracking-widest font-semibold text-gold-600">Cocktails & Jus Frais</p>
+                            <div class="relative group cursor-pointer" onclick="openLightbox(this)">
+                                <img src="Capture d'écran 2026-07-05 231302.jpg" onerror="handleMenuImageError(this, '231302')" alt="Cocktails Menu Jet Set" class="w-full h-auto object-contain rounded-lg gold-border-glow shadow-sm">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-7 space-y-6">
+                        <h3 class="font-serif text-2xl text-charcoal border-b border-gold-200 pb-3">Pâtisseries Fines & Cocktails Maison</h3>
+
+                        <div class="bg-cream/50 p-6 rounded-sm border border-gold-100/50 hover:bg-cream hover:border-gold-300 transition-all duration-300 flex flex-col md:flex-row justify-between gap-4 items-start">
+                            <div class="space-y-2 flex-1">
+                                <div class="flex justify-between items-center">
+                                    <h4 class="font-serif text-lg font-bold text-charcoal">Knafé au Fromage</h4>
+                                    <span class="font-serif text-lg font-bold text-gold-600">25 DHS</span>
+                                </div>
+                                <p class="text-xs sm:text-sm text-charcoal/70">Cheveux d'ange dorés au beurre, garniture fondante de fromage oriental, arrosés de sirop de sucre.</p>
+                            </div>
+                            <button onclick="addToPreorder('Knafé au Fromage', 25)" class="bg-charcoal hover:bg-gold-400 text-white hover:text-charcoal px-4 py-2 text-xs font-semibold uppercase tracking-wider rounded transition-colors whitespace-nowrap">Ajouter</button>
+                        </div>
+
+                        <div class="bg-cream/50 p-6 rounded-sm border border-gold-100/50 hover:bg-cream hover:border-gold-300 transition-all duration-300 flex flex-col md:flex-row justify-between gap-4 items-start">
+                            <div class="space-y-2 flex-1">
+                                <div class="flex justify-between items-center">
+                                    <h4 class="font-serif text-lg font-bold text-charcoal">Cocktail Jet Set</h4>
+                                    <span class="font-serif text-lg font-bold text-gold-600">38 DHS</span>
+                                </div>
+                                <p class="text-xs sm:text-sm text-charcoal/70">Purée d'ananas frais, nectar de mangue, coulis d'orange pressée et crème fraîche fouettée.</p>
+                            </div>
+                            <button onclick="addToPreorder('Cocktail Jet Set', 38)" class="bg-charcoal hover:bg-gold-400 text-white hover:text-charcoal px-4 py-2 text-xs font-semibold uppercase tracking-wider rounded transition-colors whitespace-nowrap">Ajouter</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brand Philosophy / Salon Highlight Section -->
+    <section id="a-propos" class="py-20 bg-cream relative overflow-hidden">
+        <div class="absolute inset-0 oriental-pattern opacity-[0.4] pointer-events-none"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div class="relative order-2 lg:order-1">
+                    <div class="absolute inset-0 border border-gold-400 translate-x-4 translate-y-4 rounded-sm"></div>
+                    <div class="relative rounded-sm overflow-hidden shadow-2xl gold-border-glow bg-white p-3">
+                        <img src="Capture d'écran 2026-07-05 231237.jpg" onerror="handleMenuImageError(this, '231237')" alt="Ambiance Jet Set Restaurant" class="w-full h-auto object-cover rounded-sm">
+                    </div>
+                </div>
+
+                <div class="space-y-6 order-1 lg:order-2 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-1.5 px-3 py-1 bg-white border border-gold-400/20 rounded-full shadow-sm">
+                        <span class="text-[10px] sm:text-xs tracking-widest uppercase font-semibold text-gold-600">Expérience Salon Exclusive</span>
+                    </div>
+                    
+                    <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl text-charcoal">
+                        Oasis de Raffinement <span class="text-gold-400 block sm:inline">à Casablanca</span>
+                    </h2>
+                    <div class="h-[1px] w-24 bg-gold-400 mx-auto lg:mx-0"></div>
+                    
+                    <p class="text-charcoal/70 text-sm sm:text-base leading-relaxed">
+                        Le Salon de Thé et Restaurant **Jet Set** incarne le prestigieux art de vivre oriental au cœur de la capitale économique marocaine.
+                    </p>
+
+                    <div class="p-6 bg-white border-l-4 border-gold-400 rounded shadow-sm text-left">
+                        <p class="font-serif italic text-charcoal text-base font-bold">"L'hospitalité n'est pas seulement un service, c'est un poème que l'on récite ensemble."</p>
+                        <p class="text-xs text-gold-600 uppercase font-semibold tracking-wider mt-2">— L'équipe Jet Set</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Smart Reservation Section -->
+    <section id="reservation" class="py-20 bg-white relative oriental-pattern">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            
+            <div class="text-center mb-12 space-y-3">
+                <span class="text-xs uppercase tracking-widest font-semibold text-gold-600">VOTRE TABLE PRIVÉE</span>
+                <h2 class="font-serif text-3xl sm:text-4xl text-charcoal">Réservation de Table & Pré-commande</h2>
+                <div class="h-[1px] w-20 bg-gold-400 mx-auto"></div>
+                <p class="text-charcoal/60 text-xs sm:text-sm">
+                    Planifiez votre visite en moins de 2 minutes et pré-commandez vos plats à l'avance.
+                </p>
+            </div>
+
+            <!-- SMART MULTI-STEP RESERVATION FORM -->
+            <div class="bg-cream/40 p-6 sm:p-10 rounded-sm border border-gold-300/30 shadow-xl relative overflow-hidden">
+                <div class="relative z-10 flex justify-between items-center mb-10 max-w-md mx-auto">
+                    <div class="flex flex-col items-center">
+                        <div id="step-indicator-1" class="w-10 h-10 rounded-full bg-gold-400 text-white flex items-center justify-center font-bold shadow-md transition-all duration-300">1</div>
+                        <span class="text-[10px] uppercase tracking-wider mt-1.5 font-bold text-gold-600">Contact</span>
+                    </div>
+                    <div class="flex-1 h-[2px] bg-gold-200 mx-2"></div>
+                    <div class="flex flex-col items-center">
+                        <div id="step-indicator-2" class="w-10 h-10 rounded-full bg-white border border-gold-300 text-charcoal/50 flex items-center justify-center font-bold transition-all duration-300">2</div>
+                        <span class="text-[10px] uppercase tracking-wider mt-1.5 font-semibold text-charcoal/40">Détails</span>
+                    </div>
+                    <div class="flex-1 h-[2px] bg-gold-200 mx-2"></div>
+                    <div class="flex flex-col items-center">
+                        <div id="step-indicator-3" class="w-10 h-10 rounded-full bg-white border border-gold-300 text-charcoal/50 flex items-center justify-center font-bold transition-all duration-300">3</div>
+                        <span class="text-[10px] uppercase tracking-wider mt-1.5 font-semibold text-charcoal/40">Plats</span>
+                    </div>
+                </div>
+
+                <!-- FORM BODY -->
+                <div class="relative z-10 space-y-6">
+                    
+                    <!-- STEP 1: Name / Phone -->
+                    <div id="form-step-1" class="space-y-4">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div class="space-y-1">
+                                <label class="text-xs uppercase tracking-wider font-semibold text-charcoal/80">Nom complet *</label>
+                                <input type="text" id="form-name" class="w-full bg-white border border-gold-200 focus:border-gold-400 px-4 py-3 rounded text-sm focus:outline-none transition-colors text-charcoal" placeholder="Ex: Karim Bensalah">
+                            </div>
+                            <div class="space-y-1">
+                                <label class="text-xs uppercase tracking-wider font-semibold text-charcoal/80">Téléphone de contact *</label>
+                                <input type="tel" id="form-phone" class="w-full bg-white border border-gold-200 focus:border-gold-400 px-4 py-3 rounded text-sm focus:outline-none transition-colors text-charcoal" placeholder="Ex: 06 12 34 56 78">
+                            </div>
+                        </div>
+                        <div class="space-y-1">
+                            <label class="text-xs uppercase tracking-wider font-semibold text-charcoal/80">Adresse Email</label>
+                            <input type="email" id="form-email" class="w-full bg-white border border-gold-200 focus:border-gold-400 px-4 py-3 rounded text-sm focus:outline-none transition-colors text-charcoal" placeholder="Ex: karim@gmail.com">
+                        </div>
+                        <div class="pt-4 flex justify-end">
+                            <button type="button" onclick="goToStep(2)" class="bg-charcoal hover:bg-gold-400 text-white hover:text-charcoal px-6 py-3 text-xs tracking-widest uppercase font-bold transition-colors rounded flex items-center gap-2">
+                                <span>Suivant</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- STEP 2: Guests, Date & Time -->
+                    <div id="form-step-2" class="hidden space-y-4">
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                            <div class="space-y-1">
+                                <label class="text-xs uppercase tracking-wider font-semibold text-charcoal/80">Nombre de Couverts *</label>
+                                <select id="form-guests" class="w-full bg-white border border-gold-200 focus:border-gold-400 px-4 py-3 rounded text-sm focus:outline-none transition-colors text-charcoal">
+                                    <option value="1 Personne">1 Personne</option>
+                                    <option value="2 Personnes" selected>2 Personnes</option>
+                                    <option value="3 Personnes">3 Personnes</option>
+                                    <option value="4 Personnes">4 Personnes</option>
+                                    <option value="5 Personnes">5 Personnes</option>
+                                    <option value="6 Personnes">6 Personnes</option>
+                                    <option value="Groupe (6+)">Groupe (6+)</option>
+                                </select>
+                            </div>
+                            <div class="space-y-1">
+                                <label class="text-xs uppercase tracking-wider font-semibold text-charcoal/80">Date souhaitée *</label>
+                                <input type="date" id="form-date" class="w-full bg-white border border-gold-200 focus:border-gold-400 px-4 py-3 rounded text-sm focus:outline-none transition-colors text-charcoal">
+                            </div>
+                            <div class="space-y-1">
+                                <label class="text-xs uppercase tracking-wider font-semibold text-charcoal/80">Heure de Table *</label>
+                                <select id="form-time" class="w-full bg-white border border-gold-200 focus:border-gold-400 px-4 py-3 rounded text-sm focus:outline-none transition-colors text-charcoal">
+                                    <option value="08:00">08:00 (Petit Déjeuner)</option>
+                                    <option value="09:30">09:30 (Petit Déjeuner)</option>
+                                    <option value="12:30">12:30 (Déjeuner)</option>
+                                    <option value="13:30">13:30 (Déjeuner)</option>
+                                    <option value="15:00">15:00 (Salon de thé)</option>
+                                    <option value="19:30" selected>19:30 (Dîner)</option>
+                                    <option value="21:00">21:00 (Dîner)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="space-y-1">
+                            <label class="text-xs uppercase tracking-wider font-semibold text-charcoal/80">Préférence de Zone</label>
+                            <div class="grid grid-cols-3 gap-2">
+                                <label class="border border-gold-200 p-3 rounded flex items-center justify-center gap-1.5 cursor-pointer hover:bg-gold-50/50 transition-colors">
+                                    <input type="radio" name="table-zone" value="Salon Cosy" checked class="accent-gold-400">
+                                    <span class="text-[10px] uppercase tracking-wider font-bold">Salon Cosy</span>
+                                </label>
+                                <label class="border border-gold-200 p-3 rounded flex items-center justify-center gap-1.5 cursor-pointer hover:bg-gold-50/50 transition-colors">
+                                    <input type="radio" name="table-zone" value="Terrasse" class="accent-gold-400">
+                                    <span class="text-[10px] uppercase tracking-wider font-bold">Terrasse</span>
+                                </label>
+                                <label class="border border-gold-200 p-3 rounded flex items-center justify-center gap-1.5 cursor-pointer hover:bg-gold-50/50 transition-colors">
+                                    <input type="radio" name="table-zone" value="Zone VIP" class="accent-gold-400">
+                                    <span class="text-[10px] uppercase tracking-wider font-bold">Zone VIP</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="pt-4 flex justify-between">
+                            <button type="button" onclick="goToStep(1)" class="border border-charcoal/20 px-5 py-3 text-xs tracking-widest uppercase font-bold rounded flex items-center gap-2">
+                                <i class="fa-solid fa-arrow-left"></i> Retour
+                            </button>
+                            <button type="button" onclick="goToStep(3)" class="bg-charcoal hover:bg-gold-400 text-white hover:text-charcoal px-6 py-3 text-xs tracking-widest uppercase font-bold transition-colors rounded flex items-center gap-2">
+                                Suivant <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- STEP 3: Pre-order Meals Step -->
+                    <div id="form-step-3" class="hidden space-y-4">
+                        <div class="p-4 bg-gold-50 border border-gold-200 rounded">
+                            <label class="flex items-center gap-3 cursor-pointer">
+                                <input type="checkbox" id="preorder-enable-checkbox" onchange="togglePreorderSection()" class="w-5 h-5 accent-gold-400 rounded">
+                                <div class="text-left">
+                                    <span class="text-xs uppercase tracking-widest font-bold text-gold-600 block">Pré-commander des plats (Optionnel)</span>
+                                    <span class="text-[10px] text-charcoal/60">Gagnez du temps et évitez l'attente lors de votre arrivée.</span>
+                                </div>
+                            </label>
+                        </div>
+
+                        <!-- Pre-order Interface -->
+                        <div id="preorder-container-interface" class="hidden space-y-4 border border-gold-100 p-4 rounded bg-white">
+                            <p class="text-xs font-bold text-charcoal uppercase tracking-wider">Sélectionnez vos favoris :</p>
+                            
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                                <label class="flex items-center justify-between p-2.5 border border-gold-50 hover:bg-gold-50/30 rounded cursor-pointer text-xs">
+                                    <div class="flex items-center gap-2 text-charcoal">
+                                        <input type="checkbox" name="preorder-items" value="Formule Bonjour (49 DHS)" onchange="calculatePreorderSummary()" class="accent-gold-400 preorder-item-cb" data-price="49">
+                                        <span>Formule Bonjour</span>
+                                    </div>
+                                    <span class="font-bold text-gold-600">49 DHS</span>
+                                </label>
+                                <label class="flex items-center justify-between p-2.5 border border-gold-50 hover:bg-gold-50/30 rounded cursor-pointer text-xs">
+                                    <div class="flex items-center gap-2 text-charcoal">
+                                        <input type="checkbox" name="preorder-items" value="Formule Casablanca (58 DHS)" onchange="calculatePreorderSummary()" class="accent-gold-400 preorder-item-cb" data-price="58">
+                                        <span>Formule Casablanca</span>
+                                    </div>
+                                    <span class="font-bold text-gold-600">58 DHS</span>
+                                </label>
+                                <label class="flex items-center justify-between p-2.5 border border-gold-50 hover:bg-gold-50/30 rounded cursor-pointer text-xs">
+                                    <div class="flex items-center gap-2 text-charcoal">
+                                        <input type="checkbox" name="preorder-items" value="Kabsa Royale (90 DHS)" onchange="calculatePreorderSummary()" class="accent-gold-400 preorder-item-cb" data-price="90">
+                                        <span>Kabsa Royale</span>
+                                    </div>
+                                    <span class="font-bold text-gold-600">90 DHS</span>
+                                </label>
+                                <label class="flex items-center justify-between p-2.5 border border-gold-50 hover:bg-gold-50/30 rounded cursor-pointer text-xs">
+                                    <div class="flex items-center gap-2 text-charcoal">
+                                        <input type="checkbox" name="preorder-items" value="Kebab Khachkhach (80 DHS)" onchange="calculatePreorderSummary()" class="accent-gold-400 preorder-item-cb" data-price="80">
+                                        <span>Kebab Khachkhach</span>
+                                    </div>
+                                    <span class="font-bold text-gold-600">80 DHS</span>
+                                </label>
+                            </div>
+
+                            <div id="dynamic-cart-items-box" class="hidden space-y-2 pt-2 border-t border-gold-100">
+                                <p class="text-[10px] uppercase tracking-wider font-bold text-gold-600">Plats sélectionnés depuis la Carte :</p>
+                                <div id="dynamic-cart-list" class="space-y-1"></div>
+                            </div>
+
+                            <div class="flex justify-between items-center bg-gold-50 p-3 rounded border border-gold-200">
+                                <span class="text-xs uppercase font-bold text-charcoal">Total Pré-commande estimé</span>
+                                <span id="preorder-total-price" class="font-serif text-base font-bold text-gold-600">0 DHS</span>
+                            </div>
+                        </div>
+
+                        <div class="space-y-1">
+                            <label class="text-xs uppercase tracking-wider font-semibold text-charcoal/80">Notes spéciales / Allergies / Occasion</label>
+                            <textarea id="form-notes" rows="2" class="w-full bg-white border border-gold-200 focus:border-gold-400 px-4 py-2.5 rounded text-sm focus:outline-none transition-colors text-charcoal" placeholder="Ex: Table en terrasse, anniversaire..."></textarea>
+                        </div>
+
+                        <div class="pt-4 flex justify-between">
+                            <button type="button" onclick="goToStep(2)" class="border border-charcoal/20 px-5 py-3 text-xs tracking-widest uppercase font-bold rounded flex items-center gap-2">
+                                <i class="fa-solid fa-arrow-left"></i> Retour
+                            </button>
+                            <button id="submit-btn" type="button" onclick="submitReservation()" class="bg-gold-400 hover:bg-charcoal text-white px-8 py-3.5 text-xs tracking-widest uppercase font-bold transition-all rounded flex items-center gap-2 shadow-lg">
+                                <i class="fa-solid fa-calendar-check"></i>
+                                <span>Confirmer la Réservation</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer id="contact" class="bg-charcoal text-white pt-20 pb-10 relative border-t border-gold-400/20 overflow-hidden oriental-pattern">
+        <div class="absolute inset-0 bg-charcoal/95 pointer-events-none"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 space-y-16">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+                
+                <!-- Col 1: Brand & Bio -->
+                <div class="space-y-6">
+                    <div class="flex items-center gap-3">
+                        <div class="h-12 w-12 relative">
+                            <img src="Capture d'écran 2026-07-05 231136.jpg" onerror="handleMenuImageError(this, '231136')" alt="Jet Set Logo" class="h-full w-full object-cover rounded-full border border-gold-400 p-0.5">
+                        </div>
+                        <div class="flex flex-col">
+                            <span class="font-serif text-xl tracking-widest font-bold text-white">JET SET</span>
+                            <span class="text-[9px] tracking-[0.3em] text-gold-400 uppercase">Casablanca</span>
+                        </div>
+                    </div>
+                    <p class="text-xs text-white/60 leading-relaxed">
+                        L'art culinaire oriental élevé au rang d'excellence. Notre salon vous promet un voyage sensoriel unique.
+                    </p>
+                    <div class="flex items-center gap-3">
+                        <span class="text-xs text-white/50 tracking-wider uppercase">Suivez-nous :</span>
+                        <a href="https://www.instagram.com/jetset.coffee/" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full border border-gold-400/50 flex items-center justify-center text-gold-400 hover:text-white hover:bg-gold-400 transition-all duration-300 shadow">
+                            <i class="fa-brands fa-instagram text-lg"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Col 2: Quick Links -->
+                <div class="space-y-6">
+                    <h4 class="font-serif text-lg text-gold-400 font-semibold tracking-wide border-b border-gold-400/20 pb-2">Navigation</h4>
+                    <ul class="space-y-3 text-xs tracking-wider uppercase font-medium">
+                        <li><a href="#accueil" class="hover:text-gold-400 transition-colors">Accueil</a></li>
+                        <li><a href="#a-propos" class="hover:text-gold-400 transition-colors">Notre Salon</a></li>
+                        <li><a href="#carte-menu" class="hover:text-gold-400 transition-colors">La Carte</a></li>
+                        <li><a href="#reservation" class="hover:text-gold-400 transition-colors">Réservation</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Hours & Service -->
+                <div class="space-y-6">
+                    <h4 class="font-serif text-lg text-gold-400 font-semibold tracking-wide border-b border-gold-400/20 pb-2">Horaires</h4>
+                    <ul class="space-y-3 text-xs text-white/70">
+                        <li class="flex justify-between">
+                            <span class="font-semibold text-white">Lundi - Dimanche :</span>
+                            <span>07:30 — 23:00</span>
+                        </li>
+                        <li class="pt-2 border-t border-white/10 flex flex-col gap-1">
+                            <span class="text-gold-400 font-bold uppercase tracking-wider text-[10px]">Service Direct :</span>
+                            <a href="tel:0522525454" class="text-sm font-semibold hover:underline">05 22 52 54 54</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Col 4: Location & Map link -->
+                <div class="space-y-6">
+                    <h4 class="font-serif text-lg text-gold-400 font-semibold tracking-wide border-b border-gold-400/20 pb-2">Adresse & Localisation</h4>
+                    <div class="space-y-4 text-xs">
+                        <p class="text-white/70 flex items-start gap-2.5">
+                            <i class="fa-solid fa-map-location-dot text-gold-400 mt-1 text-sm"></i>
+                            <span>Casablanca, Maroc - Coordonnées : <br><strong class="text-gold-400">33°32'40.0"N 7°36'45.4"W</strong></span>
+                        </p>
+                        <a href="https://www.google.com/maps?q=33.544444,-7.612611" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-transparent hover:bg-gold-400 text-gold-400 hover:text-charcoal px-4 py-2 border border-gold-400 text-[10px] tracking-widest uppercase font-bold transition-all rounded">
+                            <i class="fa-solid fa-compass"></i>
+                            <span>Ouvrir sur Google Maps</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Copyright -->
+            <div class="pt-10 border-t border-white/10 text-center text-[10px] text-white/40 uppercase tracking-widest">
+                <p>&copy; 2026 JET SET CASABLANCA. TOUS DROITS RÉSERVÉS.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- IMAGE LIGHTBOX -->
+    <div id="lightbox" class="fixed inset-0 z-50 bg-charcoal/95 backdrop-blur-md hidden flex items-center justify-center p-4" onclick="closeLightbox()">
+        <button onclick="closeLightbox()" class="absolute top-6 right-6 text-white hover:text-gold-400 text-3xl focus:outline-none transition-colors">
+            <i class="fa-solid fa-circle-xmark"></i>
+        </button>
+        <div class="relative max-w-3xl w-full max-h-[90vh] flex flex-col items-center justify-center space-y-4" onclick="event.stopPropagation()">
+            <img id="lightbox-image" src="" alt="Menu HD Page" class="max-w-full max-h-[80vh] object-contain rounded border-2 border-gold-400/50 shadow-2xl">
+            <button onclick="closeLightbox()" class="bg-gold-400 text-white font-semibold text-xs tracking-widest uppercase px-6 py-2.5 rounded shadow-lg hover:bg-white hover:text-charcoal transition-all">Fermer</button>
+        </div>
+    </div>
+
+    <!-- NOTIFICATION SYSTEM DIALOG -->
+    <div id="custom-alert-modal" class="fixed inset-0 z-50 bg-charcoal/85 backdrop-blur-sm hidden flex items-center justify-center p-4">
+        <div class="bg-white border-2 border-gold-400 rounded p-6 sm:p-8 max-w-md w-full text-center space-y-4 shadow-2xl">
+            <div class="w-16 h-16 bg-gold-50 border border-gold-200 text-gold-400 rounded-full flex items-center justify-center mx-auto text-2xl">
+                <i class="fa-solid fa-circle-check"></i>
+            </div>
+            <h4 class="font-serif text-xl text-charcoal font-bold">Réservation Envoyée</h4>
+            <p id="custom-alert-message" class="text-xs sm:text-sm text-charcoal/70 leading-relaxed"></p>
+            <div class="pt-2">
+                <button onclick="closeCustomAlert()" class="w-full bg-charcoal hover:bg-gold-400 text-white hover:text-charcoal py-3 text-xs tracking-widest uppercase font-bold transition-all rounded">Fermer</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Image Normalization and fallback solver
+        function handleMenuImageError(img, code) {
+            if (!img.dataset.retryCount) {
+                img.dataset.retryCount = "0";
+            }
+            let retry = parseInt(img.dataset.retryCount);
+            
+            // Define NFC and NFD variations for french special characters (é / ')
+            const variations = [
+                `Capture d'écran 2026-07-05 ${code}.jpg`,
+                `Capture d'écran 2026-07-05 ${code}.jpg`,
+                `Capture%20d%27%C3%A9cran%202026-07-05%20${code}.jpg`,
+                `Capture%20d%27e%CC%81cran%202026-07-05%20${code}.jpg`,
+                `Capture d'écran 2026-07-05 ${code}.png`
+            ];
+            
+            if (retry < variations.length) {
+                img.dataset.retryCount = (retry + 1).toString();
+                img.src = variations[retry];
+            } else {
+                img.onerror = null; // stop retry loop
+                img.src = `https://placehold.co/600x900/fbf9f4/c5a85c?text=Menu+Page+${code}`;
+            }
+        }
+
+        // Mobile Navigation Drawer Toggle
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        mobileBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Interactive Menu Tab Switcher
+        function switchTab(tabId) {
+            const contents = document.querySelectorAll('.menu-tab-content');
+            contents.forEach(content => content.classList.add('hidden'));
+
+            const activeContent = document.getElementById(tabId);
+            if (activeContent) {
+                activeContent.classList.remove('hidden');
+            }
+
+            const buttons = document.querySelectorAll('.menu-tab-btn');
+            buttons.forEach(button => {
+                button.classList.remove('active', 'border-gold-400', 'text-gold-400');
+                button.classList.add('border-transparent', 'text-charcoal');
+            });
+
+            const currentButton = document.getElementById('btn-' + tabId);
+            if (currentButton) {
+                currentButton.classList.add('active', 'border-gold-400', 'text-gold-400');
+                currentButton.classList.remove('border-transparent', 'text-charcoal');
+            }
+        }
+
+        // Lightbox Zoom Gallery functions
+        function openLightbox(triggerElement) {
+            const img = triggerElement.querySelector('img');
+            const lightbox = document.getElementById('lightbox');
+            const lightboxImg = document.getElementById('lightbox-image');
+            if (img && lightbox && lightboxImg) {
+                lightboxImg.src = img.src; // Copy working URL
+                lightbox.classList.remove('hidden');
+                document.body.style.overflow = 'hidden';
+            }
+        }
+
+        function closeLightbox() {
+            const lightbox = document.getElementById('lightbox');
+            if (lightbox) {
+                lightbox.classList.add('hidden');
+                document.body.style.overflow = 'auto';
+            }
+        }
+
+        // Dynamic Pre-order Cart Engine
+        let customCart = [];
+
+        function addToPreorder(itemName, price) {
+            const existsIndex = customCart.findIndex(item => item.name === itemName);
+            if (existsIndex > -1) {
+                customCart[existsIndex].qty += 1;
+            } else {
+                customCart.push({ name: itemName, price: price, qty: 1 });
+            }
+
+            const checkbox = document.getElementById('preorder-enable-checkbox');
+            if (checkbox) {
+                checkbox.checked = true;
+                togglePreorderSection();
+            }
+
+            updateDynamicCartUI();
+            calculatePreorderSummary();
+            showToastMessage(`${itemName} ajouté à la réservation`);
+        }
+
+        function removeFromCart(index) {
+            customCart.splice(index, 1);
+            updateDynamicCartUI();
+            calculatePreorderSummary();
+        }
+
+        function updateDynamicCartUI() {
+            const box = document.getElementById('dynamic-cart-items-box');
+            const list = document.getElementById('dynamic-cart-list');
+            
+            if (customCart.length === 0) {
+                box.classList.add('hidden');
+                return;
+            }
+
+            box.classList.remove('hidden');
+            list.innerHTML = '';
+
+            customCart.forEach((item, index) => {
+                const totalVal = item.price * item.qty;
+                list.innerHTML += `
+                    <div class="flex items-center justify-between p-2 bg-gold-50/50 rounded-sm border border-gold-200/30 text-xs">
+                        <div class="flex items-center gap-1.5 text-charcoal">
+                            <span class="bg-gold-400 text-white rounded px-1.5 py-0.5 text-[9px] font-bold">${item.qty}x</span>
+                            <span class="font-medium text-charcoal">${item.name}</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="font-bold text-gold-600">${totalVal} DHS</span>
+                            <button type="button" onclick="removeFromCart(${index})" class="text-red-500 hover:text-red-700 text-[10px]" title="Supprimer">
+                                <i class="fa-solid fa-trash-can"></i>
+                            </button>
+                        </div>
+                    </div>
+                `;
+            });
+        }
+
+        function togglePreorderSection() {
+            const container = document.getElementById('preorder-container-interface');
+            const checkbox = document.getElementById('preorder-enable-checkbox');
+            if (checkbox && checkbox.checked) {
+                container.classList.remove('hidden');
+            } else {
+                container.classList.add('hidden');
+            }
+            calculatePreorderSummary();
+        }
+
+        function calculatePreorderSummary() {
+            const checkboxes = document.querySelectorAll('.preorder-item-cb');
+            let total = 0;
+
+            checkboxes.forEach(cb => {
+                if (cb.checked) {
+                    total += parseFloat(cb.getAttribute('data-price') || 0);
+                }
+            });
+
+            customCart.forEach(item => {
+                total += (item.price * item.qty);
+            });
+
+            const totalDisplay = document.getElementById('preorder-total-price');
+            if (totalDisplay) {
+                totalDisplay.innerText = `${total} DHS`;
+            }
+        }
+
+        // Wizard navigation flow steps
+        function goToStep(stepNumber) {
+            // Validate step transitions manually
+            if (stepNumber === 2) {
+                const name = document.getElementById('form-name').value.trim();
+                const phone = document.getElementById('form-phone').value.trim();
+                if (!name || !phone) {
+                    showToastMessage("Veuillez renseigner votre Nom et Téléphone");
+                    return;
+                }
+            }
+
+            if (stepNumber === 3) {
+                const dateVal = document.getElementById('form-date').value;
+                if (!dateVal) {
+                    showToastMessage("Veuillez sélectionner une Date de visite");
+                    return;
+                }
+            }
+
+            // Perform screen translation
+            document.getElementById('form-step-1').classList.add('hidden');
+            document.getElementById('form-step-2').classList.add('hidden');
+            document.getElementById('form-step-3').classList.add('hidden');
+
+            document.getElementById(`form-step-${stepNumber}`).classList.remove('hidden');
+
+            // Apply indicators highlight
+            const steps = [1, 2, 3];
+            steps.forEach(st => {
+                const indicator = document.getElementById(`step-indicator-${st}`);
+                if (st <= stepNumber) {
+                    indicator.className = "w-10 h-10 rounded-full bg-gold-400 text-white flex items-center justify-center font-bold shadow-md transition-all duration-300";
+                } else {
+                    indicator.className = "w-10 h-10 rounded-full bg-white border border-gold-300 text-charcoal/50 flex items-center justify-center font-bold transition-all duration-300";
+                }
+            });
+        }
+
+        // Submit reservation routing emails to hennanioussama340@gmail.com
+        async function submitReservation() {
+            const name = document.getElementById('form-name').value.trim();
+            const phone = document.getElementById('form-phone').value.trim();
+            const email = document.getElementById('form-email').value.trim();
+            const guests = document.getElementById('form-guests').value;
+            const dateVal = document.getElementById('form-date').value;
+            const timeVal = document.getElementById('form-time').value;
+            const notes = document.getElementById('form-notes').value.trim();
+            const zone = document.querySelector('input[name="table-zone"]:checked').value;
+
+            // Compile final selected items
+            let itemsPreordered = [];
+            let estimatedPreorderTotal = 0;
+
+            const checkboxes = document.querySelectorAll('.preorder-item-cb');
+            checkboxes.forEach(cb => {
+                if (cb.checked) {
+                    itemsPreordered.push(cb.value);
+                    estimatedPreorderTotal += parseFloat(cb.getAttribute('data-price') || 0);
+                }
+            });
+
+            customCart.forEach(item => {
+                itemsPreordered.push(`${item.name} (${item.qty}x)`);
+                estimatedPreorderTotal += (item.price * item.qty);
+            });
+
+            const hasPreorder = document.getElementById('preorder-enable-checkbox').checked && itemsPreordered.length > 0;
+
+            const submitBtn = document.getElementById('submit-btn');
+            submitBtn.disabled = true;
+            submitBtn.innerHTML = `<i class="fa-solid fa-spinner animate-spin"></i> Envoi...`;
+
+            try {
+                // Email format body
+                const emailMessage = `
+🚨 NOUVELLE RÉSERVATION ENREGISTRÉE - JET SET CASABLANCA
+
+• Client : ${name}
+• Téléphone : ${phone}
+• Email : ${email || 'Non fourni'}
+• Nombre de personnes : ${guests}
+• Date : ${dateVal}
+• Heure : ${timeVal}
+• Emplacement souhaité : ${zone}
+• Notes / Allergies : ${notes || 'Aucune note'}
+
+PRÉ-COMMANDE GASTRONOMIQUE :
+• Plats pré-commandés : ${itemsPreordered.join(', ') || 'Aucun'}
+• Total estimé de la pré-commande : ${estimatedPreorderTotal} DHS
+                `;
+
+                // Fire direct Web3Forms payload
+                await fetch("https://api.web3forms.com/submit", {
+                    method: "POST",
+                    headers: {
+                        "Content-Type": "application/json",
+                        "Accept": "application/json"
+                    },
+                    body: JSON.stringify({
+                        access_key: "87c4270d-fdf2-42fe-bd7a-9db5d179c3cf",
+                        name: "Jet Set Casablanca",
+                        subject: `🚨 Nouvelle table : ${name} (${guests})`,
+                        message: emailMessage,
+                        from_name: "Jet Set Casablanca",
+                        to: "hennanioussama340@gmail.com"
+                    })
+                });
+
+                // Display UI Success Modal
+                let displayMsg = `Cher(e) <strong>${name}</strong>, votre table pour <strong>${guests}</strong> est enregistrée le <strong>${dateVal}</strong> à <strong>${timeVal}</strong>.`;
+                if (hasPreorder) {
+                    displayMsg += `<br><br><span class="text-gold-600 font-semibold uppercase text-[10px]">Plats :</span><br> ${itemsPreordered.join(', ')}.`;
+                }
+                displayMsg += `<br><br>Un email récapitulatif a été transmis instantanément à l'administration (<span class="text-gold-600 font-semibold">hennanioussama340@gmail.com</span>). Notre équipe vous contactera sous peu.`;
+
+                const modal = document.getElementById('custom-alert-modal');
+                const alertMsg = document.getElementById('custom-alert-message');
+                alertMsg.innerHTML = displayMsg;
+                modal.classList.remove('hidden');
+
+            } catch (err) {
+                console.error("Submission failed:", err);
+                showToastMessage("Une erreur réseau s'est produite. Veuillez nous contacter au 0522525454.");
+            } finally {
+                submitBtn.disabled = false;
+                submitBtn.innerHTML = `<i class="fa-solid fa-calendar-check"></i> Confirmer la Réservation`;
+            }
+        }
+
+        function closeCustomAlert() {
+            document.getElementById('custom-alert-modal').classList.add('hidden');
+            // Reset input values
+            document.getElementById('form-name').value = '';
+            document.getElementById('form-phone').value = '';
+            document.getElementById('form-email').value = '';
+            document.getElementById('form-notes').value = '';
+            customCart = [];
+            updateDynamicCartUI();
+            
+            const checkboxes = document.querySelectorAll('.preorder-item-cb');
+            checkboxes.forEach(cb => cb.checked = false);
+            
+            document.getElementById('preorder-enable-checkbox').checked = false;
+            togglePreorderSection();
+            goToStep(1);
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Lightweight Toast feedback popup
+        function showToastMessage(msg) {
+            let toast = document.createElement('div');
+            toast.className = "fixed bottom-5 right-5 z-50 bg-charcoal text-white border border-gold-400 px-5 py-3 rounded text-xs sm:text-sm font-semibold tracking-wider flex items-center gap-2 transition-all duration-300 transform translate-y-10 opacity-0";
+            toast.innerHTML = `<i class="fa-solid fa-circle-check text-gold-400"></i> <span>${msg}</span>`;
+            document.body.appendChild(toast);
+
+            setTimeout(() => {
+                toast.classList.remove('translate-y-10', 'opacity-0');
+            }, 100);
+
+            setTimeout(() => {
+                toast.classList.add('translate-y-10', 'opacity-0');
+                setTimeout(() => toast.remove(), 300);
+            }, 3000);
+        }
+
+        // Set minimum reservation date to today
+        window.addEventListener('load', () => {
+            const today = new Date().toISOString().split('T')[0];
+            const dateInput = document.getElementById('form-date');
+            if (dateInput) {
+                dateInput.setAttribute('min', today);
+            }
+        });
+
+        // Expose functions globally for layout access
+        window.switchTab = switchTab;
+        window.addToPreorder = addToPreorder;
+        window.removeFromCart = removeFromCart;
+        window.openLightbox = openLightbox;
+        window.closeLightbox = closeLightbox;
+        window.goToStep = goToStep;
+        window.togglePreorderSection = togglePreorderSection;
+        window.calculatePreorderSummary = calculatePreorderSummary;
+        window.closeCustomAlert = closeCustomAlert;
+        window.submitReservation = submitReservation;
+        window.handleMenuImageError = handleMenuImageError;
+    </script>
+</body>
+</html>
